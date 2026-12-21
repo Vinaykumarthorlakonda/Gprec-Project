@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="Formstyle.css">
+</head>
+
+<body>
+
+    <form class="container">
+
+        <h1 id="heading">Student Registration</h1>
+
+        <!-- Personal Details -->
+        <h2>Personal Details</h2>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name"
+            placeholder="Enter Full Name">
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email"
+            placeholder="Enter Email">
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter 10-digit mobile number" pattern="[0-9]{10}"
+         maxlength="10" required>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob">
+
+        <label for="password">Password:</label>
+        <input type="password" id="password"
+            placeholder="Enter Password">
+
+        <label for="confirm">Confirm Password:</label>
+        <input type="password" id="confirm"
+            placeholder="Confirm Password">
+
+
+        <!-- Gender Radio Buttons -->
+        <label>Gender:</label>
+
+        <div class="options">
+            <label>
+                <input type="radio" name="gender" value="Male"> Male
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="Female"> Female
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="Other"> Other
+            </label>
+        </div>
+
+
+        <!-- Course Dropdown -->
+        <label for="course">Select Course:</label>
+
+        <select id="course">
+            <option value="">-- Select Course --</option>
+            <option value="mern">MERN Stack</option>
+            <option value="java">Java Full Stack</option>
+            <option value="python">Python</option>
+            <option value="data">Data Science</option>
+        </select>
+
+
+        <!-- Profile Photo Upload -->
+        <label for="photo">Upload Profile Photo:</label>
+        <input type="file" id="photo" accept="image/*">
+
+
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>

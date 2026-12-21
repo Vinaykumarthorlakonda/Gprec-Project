@@ -1,0 +1,161 @@
+
+/* 1. Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* 2. Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+/* 3. Class Selector */
+.container {
+    width: 400px;
+    max-width: 100%;
+    margin: 50px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 50px;
+    box-shadow: 0px 30px 10px red;
+}
+
+/* 4. ID Selector */
+#heading {
+    text-align: center;
+    color: #173b68;
+}
+
+/* 5. Grouping Selector */
+h1, h2 {
+    color: #173b68;
+}
+
+/* 6. Descendant Selector */
+.container input,
+.container select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+/* 7. Child Selector */
+.container > label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* 8. Attribute Selector */
+input[type="email"] {
+    background-color: white;
+}
+
+input[type="password"] {
+    border-color: white;
+}
+
+input[type="file"] {
+    background-color: #f8fafc;
+}
+
+/* 9. Pseudo-class Selector */
+input:focus,
+select:focus {
+    outline: 2px solid blue;
+}
+
+/* Hover Pseudo-class */
+button:hover {
+    background-color: blue;
+    cursor: pointer;
+}
+
+/* 10. Pseudo-element Selector */
+#heading::after {
+    content: "";
+    color: orange;
+}
+
+/* First Letter Pseudo-element */
+h2::first-letter {
+    color: #2563eb;
+}
+
+/* 11. Adjacent Sibling Selector */
+h1 + h2 {
+    margin-top: 25px;
+}
+
+/* 12. General Sibling Selector */
+h1 ~ h2 {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 8px;
+}
+
+/* 13. Compound Selector */
+input[type="text"] {
+    background-color: #fff;
+}
+
+/* Radio Button Layout */
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 8px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: normal;
+}
+
+.options input[type="radio"] {
+    width: auto;
+    margin: 0;
+}
+
+/* Dropdown */
+select {
+    background-color: white;
+    cursor: pointer;
+}
+
+/* File Upload */
+input[type="file"] {
+    cursor: pointer;
+}
+
+/* Button Styling */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #173b68;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Button Hover */
+button:hover {
+    background-color: #2563eb;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .container {
+        width: 100%;
+        padding: 18px;
+    }
+}
